@@ -45,11 +45,13 @@ G	NA	Bangalore
 G	Bangalore	Hyderabad
 
 List of users who can fly from source: Bangalore  to destination: Hyderabad.
+
  
 5. Sort the below list in order of quantity
 Input = [['p0', 15], ['p1', 10], ['p2', 2],['p4', 150]]
  
 Ans: https://www.geeksforgeeks.org/python-sort-list-according-second-element-sublist/
+
  
 6. Return the diff: A-B
 str1 = "1 2 3 4 5 6 7 8 9 10 10"
@@ -58,6 +60,7 @@ str2 = "1 2 3 4 5 11"
 Output:
 6 7 8 9 10 10 11
  
+
 7.
 Csv file like this: 
 1st col: store id, rest are product ids
@@ -69,6 +72,7 @@ Csv file like this: 
 5,p1,p2,p3,p4,p5,p6,p7,p8
  
 Store with the highest number of products
+
  
 8.
 1,dilip,1000, 01/01/2020 -> null
